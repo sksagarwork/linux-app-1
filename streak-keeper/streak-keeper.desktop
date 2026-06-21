@@ -1,0 +1,16 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Streak Keeper
+Comment=Maintain your GitHub streak automatically with one click
+Exec=bash -c "cd %k; ./streak-keeper-gui.sh"
+Path=%k
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;Development;
+StartupNotify=true
+Actions=ForceRun;
+
+[Desktop Action ForceRun]
+Name=Force Commit (Skip Cheek)
+Exec=bash -c "cd %k; ./streak-keeper-gui.sh --force"
